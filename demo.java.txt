@@ -1,0 +1,6 @@
+demo.java
+class.demo
+public.class voidmain(string[]args){
+system.out.print.ln("hello world");
+{}
+}
